@@ -62,9 +62,9 @@ public class Main extends Activity {
         unlock.setBackgroundColor(Color.parseColor("#0a84ff"));
         unlock.setTextColor(Color.WHITE);
         RelativeLayout.LayoutParams lp4 = new RelativeLayout.LayoutParams(
-                220, 60);
+                240, 64);
         lp4.addRule(RelativeLayout.CENTER_IN_PARENT);
-        lp4.topMargin = 160;
+        lp4.topMargin = 170;
         unlock.setOnClickListener(v -> {
             locked = false;
             showHomeScreen();
