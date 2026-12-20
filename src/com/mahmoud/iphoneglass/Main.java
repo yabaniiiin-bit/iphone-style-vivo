@@ -1,6 +1,6 @@
 package com.mahmoud.iphoneglass;
 
-// Mahmoud Build v2 - Fixed No XML Resources
+// Mahmoud Build v3 - Fixed ComponentName
 
 import android.app.Activity;
 import android.content.ComponentName;
@@ -443,7 +443,11 @@ public class Main extends Activity {
             Map<String, Object> map = new HashMap<>();
             map.put("label", ri.loadLabel(pm).toString());
             map.put("icon", ri.loadIcon(pm));
-            map.put("component", ri.activityInfo != null ? ri.activityInfo.componentName : null);
+            if (ri.activityInfo != null) {
+                map.put("component", new ComponentName(ri.activityInfo.packageName, ri.activityInfo.name));
+            } else {
+                map.put("component", null);
+            }
             apps.add(map);
         }
         return apps;
