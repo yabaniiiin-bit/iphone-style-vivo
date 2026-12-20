@@ -1,6 +1,6 @@
 package com.mahmoud.iphoneglass;
 
-// Mahmoud Build v2 - Fixed
+// Mahmoud Build v2 - Fixed No XML Resources
 
 import android.app.Activity;
 import android.content.ComponentName;
