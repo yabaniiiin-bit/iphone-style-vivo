@@ -7,6 +7,7 @@ import android.view.*;
 import android.widget.*;
 import android.graphics.*;
 import android.content.*;
+import android.text.TextUtils;
 import java.util.*;
 
 public class Main extends Activity {
