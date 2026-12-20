@@ -9,6 +9,7 @@ import android.content.pm.ResolveInfo;
 import android.graphics.Bitmap;
 import android.graphics.Bitmap.Config;
 import android.graphics.Canvas;
+import android.graphics.Color;
 import android.graphics.Paint;
 import android.graphics.Rect;
 import android.graphics.Typeface;
@@ -151,11 +152,11 @@ public class Main extends Activity {
                 btn.setTag(val);
                 btn.setTextSize(24f);
                 btn.setTextColor(0xFFFFFFFF);
-                btn.setBackgroundResource(android.R.drawable.btn_default);
+                final int finalVal = val;
                 btn.setOnClickListener(new View.OnClickListener() {
                     @Override
                     public void onClick(View v) {
-                        onLockKey(val);
+                        onLockKey(finalVal);
                     }
                 });
 
